@@ -1,0 +1,396 @@
+.admin-panel {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.admin-panel h1 {
+  color: #ff4500;
+  margin-bottom: 24px;
+  text-align: center;
+  font-size: 32px;
+}
+
+.admin-navigation {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 16px;
+}
+
+.nav-btn {
+  padding: 12px 24px;
+  background: #2a2a2a;
+  border: 2px solid #444;
+  border-radius: 8px;
+  color: #ccc;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.nav-btn:hover {
+  background: #3a3a3a;
+  color: white;
+}
+
+.nav-btn.active {
+  background: #ff4500;
+  color: white;
+  border-color: #ff4500;
+}
+
+.movies-management {
+  background: #1a1a1a;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.movies-management h2 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.movie-form {
+  background: #2a2a2a;
+  padding: 24px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+  border: 1px solid #444;
+}
+
+.movie-form h3 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  font-size: 19px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ff4500;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background: #1a1a1a;
+  color: white;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #ff4500;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn-primary1{
+  background-color: #ff4500;
+  color: white;
+}
+
+.btn-primary1:hover {
+  background-color: #ff6347;
+}
+
+.btn-secondary1 {
+  background-color: #666;
+  color: white;
+}
+
+.btn-secondary1:hover {
+  background-color: #777;
+}
+
+.btn-edit1 {
+  background-color: #ffa500;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-edit1:hover {
+  background-color: #ff8c00;
+}
+
+.btn-delete1 {
+  background-color: #dc3545;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-delete1:hover {
+  background-color: #c82333;
+}
+
+.movies-list {
+  margin-bottom: 32px;
+}
+
+.movies-list h3 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  font-size: 20px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #444;
+}
+
+.movies-list:first-of-type h3 {
+  border-bottom: 2px solid #28a745;
+}
+
+.movies-list:last-of-type h3 {
+  border-bottom: 2px solid #dc3545;
+}
+
+.no-movies {
+  text-align: center;
+  padding: 32px;
+  background: #2a2a2a;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+.no-movies p {
+  color: #ccc;
+  font-size: 16px;
+}
+
+.admin-movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.admin-movie-card {
+  background: #2a2a2a;
+  border-radius: 8px;
+  padding: 24px;
+  border: 2px solid #444;
+  display: flex;
+  gap: 24px;
+}
+
+.admin-movie-card.expired {
+  border-color: #dc3545;
+  background: #2a1a1a;
+}
+
+.admin-movie-image {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.admin-movie-image img {
+  width: 120px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.expired-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(220, 53, 69, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+.admin-movie-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-movie-info h4 {
+  color: #ff4500;
+  margin-bottom: 8px;
+  font-size: 18px;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.admin-movie-info p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.4;
+}
+
+.movie-dates,
+.movie-actors {
+  font-size: 13px;
+}
+
+.movie-actors {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.admin-movie-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .admin-panel {
+    padding: 16px;
+  }
+  
+  .admin-panel h1 {
+    font-size: 26px;
+  }
+  
+  .admin-navigation {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .nav-btn {
+    text-align: center;
+    padding: 12px;
+  }
+  
+  .movies-management {
+    padding: 16px;
+  }
+  
+  .movie-form {
+    padding: 18px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .admin-movies-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .admin-movie-card {
+    flex-direction: column;
+    gap: 16px;
+    padding: 18px;
+  }
+  
+  .admin-movie-image {
+    align-self: center;
+  }
+  
+  .admin-movie-image img {
+    width: 150px;
+    height: 200px;
+  }
+  
+  .form-buttons {
+    flex-direction: column;
+  }
+  
+  .admin-movie-actions {
+    justify-content: center;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-panel {
+    padding: 12px;
+  }
+  
+  .admin-panel h1 {
+    font-size: 22px;
+  }
+  
+  .admin-movie-card {
+    padding: 16px;
+  }
+  
+  .admin-movie-image img {
+    width: 120px;
+    height: 160px;
+  }
+  
+  .admin-movie-info h4 {
+    font-size: 16px;
+  }
+  
+  .admin-movie-info p {
+    font-size: 13px;
+  }
+  
+  .admin-movie-actions {
+    flex-direction: column;
+  }
+  
+  .admin-movie-actions .btn {
+    width: 100%;
+  }
+}

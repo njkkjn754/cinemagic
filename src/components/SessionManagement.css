@@ -1,0 +1,392 @@
+.session-management {
+  background: #1a1a1a;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  margin-bottom: 32px;
+}
+
+.session-management h2 {
+  color: #ff4500;
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+.session-form {
+  background: #2a2a2a;
+  padding: 24px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+  border: 1px solid #444;
+}
+
+.session-form h3 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  font-size: 19px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #ff4500;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background: #1a1a1a;
+  color: white;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #ff4500;
+}
+
+.calculated-end-time {
+  padding: 12px;
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 5px;
+  color: white;
+  height: 42.5px;
+  display: flex;
+  align-items: center;
+}
+
+.end-time-value {
+  font-size: 16px;
+  color: white;
+}
+
+.ticket-prices-section {
+  margin: 24px 0;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+.ticket-prices-section h4 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.ticket-prices {
+  gap: 16px;
+}
+
+.ticket-price-input {
+  padding: 12px;
+  background: #2a2a2a;
+  border-radius: 5px;
+  border: 1px solid #444;
+}
+
+.ticket-price-input label {
+  color: #ccc;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.price-input {
+  padding: 8px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background: #1a1a1a;
+  color: white;
+  width: 150px;
+  font-size: 16px;
+}
+
+.price-input:focus {
+  border-color: #ff4500;
+}
+
+.currency {
+  color: #ff4500;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.btn-primary1{
+  background-color: #ff4500;
+  color: white;
+}
+
+.btn-primary1:hover {
+  background-color: #ff6347;
+}
+
+.btn-secondary1 {
+  background-color: #666;
+  color: white;
+}
+
+.btn-secondary1:hover {
+  background-color: #777;
+}
+
+.btn-edit1 {
+  background-color: #ffa500;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-edit1:hover {
+  background-color: #ff8c00;
+}
+
+.btn-delete1 {
+  background-color: #dc3545;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-delete1:hover {
+  background-color: #c82333;
+}
+
+.sessions-list {
+  margin-bottom: 32px;
+}
+
+.sessions-list h3 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  font-size: 20px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #444;
+}
+
+.active-sessions-title {
+  border-bottom: 2px solid #28a745 !important;
+}
+
+.expired-sessions-title {
+  border-bottom: 2px solid #dc3545 !important;
+}
+
+.no-sessions {
+  text-align: center;
+  padding: 32px;
+  background: #2a2a2a;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+.no-sessions p {
+  color: #ccc;
+  font-size: 16px;
+}
+
+.sessions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.session-card {
+  background: #2a2a2a;
+  border-radius: 8px;
+  padding: 24px;
+  border: 2px solid #444;
+}
+
+.session-card.expired {
+  border-color: #dc3545;
+  background: #2a1a1a;
+  opacity: 0.8;
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.session-header h4 {
+  color: #ff4500;
+  margin: 0;
+  font-size: 18px;
+  flex: 1;
+  margin-right: 16px;
+}
+
+.session-details {
+  margin-bottom: 16px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.detail-label {
+  color: #ff4500;
+  font-weight: bold;
+  min-width: 140px;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.detail-value {
+  color: #ccc;
+  flex: 1;
+  line-height: 1.3;
+  margin-left: 20px;
+}
+
+.ticket-price {
+  display: inline-block;
+  background: #333;
+  padding: 4px 8px;
+  border-radius: 5px;
+  margin: 4px 8px 4px 0;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.session-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .session-management {
+    padding: 16px;
+  }
+  
+  .session-form {
+    padding: 18px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .sessions-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .session-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .ticket-prices {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .session-actions {
+    flex-direction: column;
+  }
+  
+  .session-actions .btn {
+    width: 100%;
+  }
+  
+  .detail-row {
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .btn {
+    padding: 10px 16px;
+    font-size: 18px;
+  }
+  
+  .session-header h4 {
+    font-size: 18px;
+  }
+  
+  .detail-label {
+    min-width: auto;
+    margin-right: 0;
+    width: 100%;
+  }
+  
+  .price-input {
+    width: 100px;
+  }
+}
+
+@media (max-width: 480px) {
+  .session-management {
+    padding: 12px;
+  }
+  
+  .session-card {
+    padding: 16px;
+  }
+  
+  .form-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .btn {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+  
+  .session-header h4 {
+    font-size: 16px;
+  }
+  
+  .detail-row {
+    font-size: 13px;
+  }
+  
+  .ticket-price-input {
+    padding: 10px;
+  }
+  
+  .price-input {
+    width: 120px;
+  }
+}

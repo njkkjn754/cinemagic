@@ -1,0 +1,111 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  email     String   @unique
+  password  String
+  name      String
+  isAdmin   Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  bookings  Booking[]
+  reviews   Review[]
+}
+
+model Movie {
+  id          Int      @id @default(autoincrement())
+  title       String
+  description String?
+  genre       String?
+  duration    Int
+  startDate   DateTime?
+  endDate     DateTime?
+  actors      String?
+  imageUrl    String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  sessions    Session[]
+  reviews     Review[]
+}
+
+model Hall {
+  id       String @id
+  name     String
+  capacity Int
+  sessions Session[]
+}
+
+model Session {
+  id           Int          @id @default(autoincrement())
+  movieId      Int
+  hallId       String
+  startTime    DateTime
+  endTime      DateTime
+  createdAt    DateTime     @default(now())
+  movie        Movie        @relation(fields: [movieId], references: [id], onDelete: Cascade)
+  hall         Hall         @relation(fields: [hallId], references: [id], onDelete: Cascade)
+  ticketPrices TicketPrice[]
+  bookings     Booking[]
+}
+
+model TicketPrice {
+  sessionId Int
+  seatType  String
+  price     Float
+  session   Session @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  @@id([sessionId, seatType])
+}
+
+model Booking {
+  id          Int          @id @default(autoincrement())
+  userId      Int
+  sessionId   Int
+  bookingTime DateTime     @default(now())
+  status      String
+  totalPrice  Float
+  paidAt      DateTime?
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  session     Session      @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  bookedSeats BookedSeat[]
+}
+
+model BookedSeat {
+  id         Int     @id @default(autoincrement())
+  bookingId  Int
+  seatRow    Int
+  seatNumber Int
+  seatType   String
+  price      Float
+  booking    Booking @relation(fields: [bookingId], references: [id], onDelete: Cascade)
+}
+
+model Review {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  movieId   Int
+  rating    Int?
+  comment   String?
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  movie     Movie    @relation(fields: [movieId], references: [id], onDelete: Cascade)
+}
+
+model Log {
+  id         Int      @id @default(autoincrement())
+  level      String
+  message    String
+  method     String?
+  url        String?
+  statusCode Int?
+  userId     Int?
+  ip         String?
+  userAgent  String?
+  stack      String?
+  createdAt  DateTime @default(now())
+}

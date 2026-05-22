@@ -1,0 +1,442 @@
+.booking-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+  min-height: 100vh;
+}
+
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #333;
+}
+
+.booking-header h1 {
+  color: #ff4500;
+  margin: 0;
+  font-size: 32px;
+}
+
+.booking-info {
+  background: #1a1a1a;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  margin-bottom: 32px;
+}
+
+.movie-info h2 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.movie-info p {
+  color: #ccc;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.cinema-hall {
+  background: #1a1a1a;
+  padding: 32px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.screen {
+  background: #333;
+  color: white;
+  padding: 16px;
+  margin-bottom: 48px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 19px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.seats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.row-number {
+  color: #ff4500;
+  font-weight: bold;
+  min-width: 60px;
+  text-align: right;
+  font-size: 16px;
+}
+
+.seats {
+  display: flex;
+  gap: 8px;
+}
+
+.seat {
+  width: 40px;
+  height: 40px;
+  border: 2px solid;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.seat:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.seat.standard {
+  border-color: #28a745;
+  background: #1a3a1a;
+}
+
+.seat.premium {
+  border-color: #ffc107;
+  background: #3a2a1a;
+}
+
+.seat.luxury {
+  border-color: #dc3545;
+  background: #3a1a1a;
+}
+
+.seat.vip {
+  border-color: #6f42c1;
+  background: #2a1a3a;
+}
+
+.seat.occupied {
+  background: #444;
+  border-color: #666;
+  color: #666;
+}
+
+.seat.selected {
+  border-color: #ff4500;
+  background: #ff4500;
+  color: white;
+  transform: scale(1.1);
+}
+
+.seat:hover:not(:disabled) {
+  transform: scale(1.1);
+}
+
+.booking-controls {
+  background: #1a1a1a;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  margin-bottom: 32px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+.selected-seats h3 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+
+.selected-seats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.selected-seat-tag {
+  background: #2a2a2a;
+  padding: 8px 16px;
+  border-radius: 5px;
+  border-left: 4px solid #ff4500;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.booking-summary {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.total-price {
+  font-size: 20px;
+  color: #ff4500;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.book-btn {
+  padding: 16px 32px;
+  font-size: 18px;
+  font-weight: bold;
+  width: 100%;
+}
+
+.book-btn:disabled {
+  background: #666;
+  cursor: not-allowed;
+}
+
+.seats-legend {
+  background: #1a1a1a;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.seats-legend h4 {
+  color: #ff4500;
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.legend-items {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+  font-size: 16px;
+}
+
+.seat-example {
+  width: 30px;
+  height: 30px;
+  border: 2px solid;
+  border-radius: 5px;
+}
+
+.seat-example.standard {
+  border-color: #28a745;
+  background: #1a3a1a;
+}
+
+.seat-example.premium {
+  border-color: #ffc107;
+  background: #3a2a1a;
+}
+
+.seat-example.luxury {
+  border-color: #dc3545;
+  background: #3a1a1a;
+}
+
+.seat-example.vip {
+  border-color: #6f42c1;
+  background: #2a1a3a;
+}
+
+.seat-example.occupied {
+  background: #444;
+  border-color: #666;
+}
+
+.seat-example.selected {
+  border-color: #ff4500;
+  background: #ff4500;
+}
+
+.booking-not-found {
+  text-align: center;
+  padding: 48px;
+}
+
+.booking-not-found h2 {
+  color: #ff4500;
+  margin-bottom: 32px;
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  .booking-page {
+    padding: 16px;
+  }
+
+  .booking-header {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .booking-header h1 {
+    font-size: 26px;
+  }
+
+  .cinema-hall {
+    padding: 24px;
+  }
+
+  .screen {
+    font-size: 18px;
+    padding: 14px;
+    margin-bottom: 32px;
+  }
+
+  .seat {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+
+  .seat-row {
+    gap: 12px;
+  }
+
+  .row-number {
+    min-width: 50px;
+    font-size: 14px;
+  }
+
+  .booking-controls {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 20px;
+  }
+
+  .selected-seats h3 {
+    font-size: 18px;
+  }
+
+  .total-price {
+    font-size: 18px;
+  }
+
+  .book-btn {
+    padding: 14px 28px;
+    font-size: 16px;
+  }
+
+  .legend-items {
+    gap: 24px;
+  }
+
+  .legend-item {
+    font-size: 14px;
+  }
+
+  .seat:hover:not(:disabled) {
+    transform: scale(1.05);
+  }
+  
+  .seat.selected {
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 560px) {
+  .seat {
+    width: 25px;
+    height: 25px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-page {
+    padding: 12px;
+  }
+
+  .booking-header h1 {
+    font-size: 22px;
+  }
+
+  .cinema-hall {
+    padding: 20px;
+  }
+
+  .screen {
+    font-size: 16px;
+    padding: 12px;
+    margin-bottom: 24px;
+  }
+
+  .seats {
+    gap: 4px;
+  }
+
+  .seat {
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
+  }
+
+  .seat-row {
+    gap: 8px;
+  }
+
+  .row-number {
+    min-width: 40px;
+    font-size: 12px;
+  }
+
+  .booking-info,
+  .booking-controls,
+  .seats-legend {
+    padding: 16px;
+  }
+
+  .selected-seat-tag {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .book-btn {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+
+  .legend-items {
+    gap: 16px;
+  }
+
+  .legend-item {
+    font-size: 12px;
+  }
+
+  .seat-example {
+    width: 25px;
+    height: 25px;
+  }
+
+  .movie-info h2 {
+    font-size: 20px;
+  }
+
+  .movie-info p {
+    font-size: 14px;
+  }
+}

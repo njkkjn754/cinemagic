@@ -1,0 +1,143 @@
+.home {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 48px 0;
+  background: #1a1a1a;
+  margin-bottom: 32px;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.hero-section h1 {
+  font-size: 48px;
+  color: #ff4500;
+  margin-bottom: 16px;
+}
+
+.hero-section p {
+  font-size: 20px;
+  color: #ccc;
+}
+
+.movies-section {
+  margin-top: 32px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.section-header h2 {
+  color: #ff4500;
+  margin: 0;
+  font-size: 24px;
+}
+
+.genre-filter {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.genre-btn {
+  padding: 8px 16px;
+  border: 1px solid #444;
+  background: #2a2a2a;
+  color: #ccc;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.genre-btn.active {
+  background: #ff4500;
+  color: white;
+  border-color: #ff4500;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.no-movies {
+  text-align: center;
+  padding: 48px;
+  background: #1a1a1a;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+.no-movies p {
+  color: #ccc;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .home {
+    padding: 16px;
+  }
+  
+  .hero-section {
+    padding: 32px 0;
+  }
+  
+  .hero-section h1 {
+    font-size: 32px;
+  }
+  
+  .hero-section p {
+    font-size: 16px;
+  }
+  
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .genre-filter {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+  
+  .movies-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home {
+    padding: 12px;
+  }
+  
+  .hero-section {
+    padding: 24px 0;
+    margin-bottom: 24px;
+  }
+  
+  .hero-section h1 {
+    font-size: 26px;
+  }
+  
+  .movies-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .no-movies {
+    padding: 32px 16px;
+  }
+}
